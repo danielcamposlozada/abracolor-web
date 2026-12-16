@@ -1,4 +1,4 @@
-// Lienzo Mágico sin internet: guarda lo que abre la primera vez y después lo sirve desde el teléfono.
+// Abracolor sin internet: guarda lo que abre la primera vez y después lo sirve desde el teléfono.
 const CAJA = 'lienzo-v1'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CAJA).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest'])))

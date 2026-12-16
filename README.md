@@ -1,4 +1,4 @@
-# Lienzo Mágico (versión de prueba)
+# Abracolor (versión de prueba)
 
 Pintar y hacer música. Para niños de 2 a 5 años. Sin internet, sin cuentas, sin anuncios.
 
