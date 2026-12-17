@@ -12,11 +12,14 @@
   <link rel="icon" href="./icono-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="./icono-180.png">
   <title>Abracolor</title>
-  <script type="module" crossorigin src="./assets/app-jB1D3epX.js"></script>
+  <!-- La intro empieza con el papel vacío: así lo primero que se ve es el papel, no el taller (intro.ts). -->
+  <style>.intro { position: fixed; inset: 0; z-index: 1200; background: #F4F2ED; }</style>
+  <script type="module" crossorigin src="./assets/app-Bea9Cgxw.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/voz-dIWGYRsW.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-CQcF3eQJ.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-CYGioVsX.css">
 </head>
 <body>
+  <div class="intro"></div>
   <main class="taller">
     <section class="banco bandeja" aria-label="Los músicos: elige un color"></section>
     <section class="mesa-hoja">
